@@ -4,7 +4,7 @@ const TOKEN_KEY = "flora-kz-reviewer-token";
 /** Адрес Python API. Меняется на странице настроек, по умолчанию — тот же хост. */
 export function getApiBase(): string {
   if (typeof window === "undefined") return "";
-  return window.localStorage.getItem(KEY) || import.meta.env.VITE_API_URL || "http://localhost:8000";
+  return window.localStorage.getItem(KEY) || "https://flora-kz-backend.onrender.com";
 }
 
 export function setApiBase(url: string) {
