@@ -45,11 +45,9 @@ function Identify() {
         setPredictions(data.predictions);
       } else {
         setNotice(t("identify.notReady"));
-        setDemo(plants[Math.floor(Math.random() * plants.length)]);
       }
     } catch {
       setNotice(t("identify.offline"));
-      setDemo(plants[Math.floor(Math.random() * plants.length)]);
     }
     setLoading(false);
   }
