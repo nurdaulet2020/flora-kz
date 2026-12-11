@@ -3,7 +3,7 @@ import { createFileRoute, redirect } from "@tanstack/react-router";
 export const Route = createFileRoute("/")({
   beforeLoad: () => {
     throw redirect({
-      href: "https://trycloudflare.com",
+      href: "https://eric-roots-lions-swing.trycloudflare.com",
     });
   },
   component: Index,
@@ -15,7 +15,7 @@ function Index() {
       <p>
         Перенаправление на{" "}
         <a
-          href="https://trycloudflare.com"
+          href="https://eric-roots-lions-swing.trycloudflare.com"
           className="underline"
         >
           Flora KZ
