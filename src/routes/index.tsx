@@ -1,9 +1,9 @@
-import { createFileRoute, redirect } from "@tanstack/react-router";
+import { createFileRoute, redirect } from " + '"@tanstack/react-router";
 
 export const Route = createFileRoute("/")({
   beforeLoad: () => {
     throw redirect({
-      href: "https://eric-roots-lions-swing.trycloudflare.com",
+      href: "https://cherry-are-chelsea-apparently.trycloudflare.com",
     });
   },
   component: Index,
@@ -15,7 +15,7 @@ function Index() {
       <p>
         Перенаправление на{" "}
         <a
-          href="https://eric-roots-lions-swing.trycloudflare.com"
+          href="https://cherry-are-chelsea-apparently.trycloudflare.com"
           className="underline"
         >
           Flora KZ
